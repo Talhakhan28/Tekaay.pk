@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Manrope", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  --bg-main: #070d18;
+  --bg-soft: #121c2d;
+  --surface: #f7f9fc;
+  --text-main: #e9eef7;
+  --accent: #f4b63d;
+  --accent-strong: #ea8a1c;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(244, 182, 61, 0.18), transparent 60%),
+    radial-gradient(900px 500px at -10% 20%, rgba(54, 123, 255, 0.16), transparent 55%),
+    var(--bg-main);
+  color: var(--text-main);
+}

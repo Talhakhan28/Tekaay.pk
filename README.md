@@ -1,4 +1,6 @@
 ﻿# Tekaay.pk
+<img width="1890" height="927" alt="image" src="https://github.com/user-attachments/assets/73b197c2-f758-4d7f-a73e-9734291d8ed5" />
+<img width="1889" height="939" alt="image" src="https://github.com/user-attachments/assets/286f7f00-dd07-42a9-86d9-49ce1cb69b99" />
 
 A full-stack e-commerce web application for footwear, built with a React frontend and Node.js/Express backend.
 

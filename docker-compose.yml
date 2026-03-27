@@ -1,0 +1,49 @@
+version: "3.9"
+
+services:
+
+  mongodb:
+    image: mongo
+    container_name: mongo_db
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - mern_network
+  backend:
+    build: ./Backend
+    container_name: mern_backend
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mongodb
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017/tekaay
+    networks:
+      - mern_network
+  frontend:
+    build: ./frontend
+    container_name: mern_frontend
+    depends_on:
+      - backend
+    networks:
+      - mern_network
+
+  nginx:
+    image: nginx:latest
+    container_name: mern_nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - frontend
+      - backend
+    networks:
+      - mern_network
+
+volumes:
+  mongo_data:
+
+networks:
+  mern_network:
+    driver: bridge
